@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yumz.my.id/sitemap.xml
